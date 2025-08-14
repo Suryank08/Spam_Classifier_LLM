@@ -1,0 +1,23 @@
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Local Jupyter Configuration
+.jupyter/
+
+# Python Cache
+__pycache__/
+
+# LLM pretrained weightsdata 
+gpt2/
+gpt2
+
+# Dataset archive
+sms_spam_collection.zip
+
+# The dataset itself (if you want to ignore it)
+# sms_spam_collection/
+
+# The data split files (if you want to ignore them)
+# test.csv
+# train.csv
+# validation.csv
